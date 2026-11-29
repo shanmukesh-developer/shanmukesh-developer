@@ -1,129 +1,55 @@
-<div align="center">
+<p align="center">
+  <img width="100%" src="./assets/banner.svg" alt="Shanmukesh Kunjam — Founder and Product Engineer" />
+</p>
 
-<img width="100%" src="./assets/banner.svg" alt="Shanmukesh Kunjam — Founder & product builder" />
-
-<a href="https://github.com/shanmukesh-developer"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=C9A84C&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=80&lines=I+build+products+people+actually+use.;Delivery+super-apps+%E2%80%A2+Multiplayer+game+hubs+%E2%80%A2+AI+workspaces;Idea+%E2%86%92+design+%E2%86%92+backend+%E2%86%92+Play+Store.+End+to+end." alt="I build products people actually use." /></a>
-
-[![Email](https://img.shields.io/badge/Email-kunjamshanmukesh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kunjamshanmukesh@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-shannu._85-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/shannu._85)
-[![Profile Views](https://komarev.com/ghpvc/?username=shanmukesh-developer&style=for-the-badge&color=C9A84C&label=PROFILE+VIEWS)](https://github.com/shanmukesh-developer)
-
-</div>
+<p align="center">
+  <a href="mailto:kunjamshanmukesh@gmail.com">Email</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/shannu._85">Instagram</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/shanmukesh-developer?tab=repositories">All work</a>
+</p>
 
 <br/>
 
-<table>
-<tr>
-<td width="60%" valign="top">
+I build products end to end — from the first sketch to an app in people's hands. Design, interfaces, real-time servers, databases and store releases, usually as a team of one. I care most about the details users feel: speed, clarity and the moment something just works.
 
-### 👑 About me
-
-I'm a **founder who ships**. I take products from a sketch to a live app in people's pockets — design, front end, real-time servers, databases and the Play Store release — usually on my own.
-
-- 🛵 Building **ZenWe**, a local delivery super-app with five companion apps
-- 🎮 Running **SV Game Zone**, a 33-game multiplayer hub for Android
-- ⚡ Obsessed with **feel**: 60 fps, instant feedback, zero-friction UX
-- 🎓 Student builder — learning in public, one release at a time
-
-</td>
-<td width="40%" valign="top">
-
-### 📌 Right now
-
-```yaml
-building:  SV Game Zone 2.0
-focus:     game feel · smooth 60fps
-shipping:  weekly Android builds
-learning:  real-time systems at scale
-open_to:   collabs & freelance builds
-```
-
-</td>
-</tr>
-</table>
-
----
-
-### 🚀 Flagship products
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🛵 [ZenWe](https://github.com/shanmukesh-developer/zenvy)
-**Local delivery super-app** — food, groceries, services and rides in one app, with dedicated apps for restaurants, vendors, riders and partners, plus a live admin command centre with real-time order tracking.
-
-`React Native` `Next.js` `Node.js` `Socket.IO` `PostgreSQL`
-
-</td>
-<td width="50%" valign="top">
-
-#### 🎮 [SV Game Zone](https://github.com/shanmukesh-developer/houseee-game)
-**Multiplayer game hub for Android** — 33 games: Tambola, Ludo, Rummy, Snakes & Ladders, Sweet Match, Bubble Shooter, Color Pour, Ring Splash and live arena battles. Voice chat, offline vs-computer modes, endless levels and college leaderboards.
-
-`React` `Capacitor` `Socket.IO` `Supabase` `Canvas`
-
-</td>
-</tr>
-</table>
-
-### 🧩 More creations
-
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| 🍽️ [**BESTA ERP**](https://github.com/shanmukesh-developer/restaurant-management-software) | Restaurant OS — kitchen display, table routing, roles, native Android build | `Node.js` `Capacitor` |
-| 🤖 [**Corporate Smart Messenger**](https://github.com/shanmukesh-developer/corporate-smart-messanger) | Ask your team's chat history in plain language — RAG pipeline with instant summaries | `Python` `LangChain` `ChromaDB` |
-| 🏏 [**IPL Auction**](https://github.com/shanmukesh-developer/ipl-aution) | Real-time multiplayer auction room — bid for players live with friends | `JavaScript` `Socket.IO` |
-| 💬 [**Close Chat**](https://github.com/shanmukesh-developer/close_chat) | Privacy-first real-time chat | `Node.js` `PostgreSQL` |
-| 💻 [**Code Practice Platform**](https://github.com/shanmukesh-developer/python-practice-platform) | Live code sandbox that catches infinite loops before they run | `Python` `Flask` `Docker` |
-
----
-
-### 🛠️ Stack I ship with
-
-<div align="center">
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
 <br/>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
 
-</div>
+## Flagship
 
----
+<p align="center">
+  <a href="https://github.com/shanmukesh-developer/zenvy"><img width="49%" src="./assets/card-zenwe.svg" alt="ZenWe — a local delivery super-app for food, groceries, services and rides" /></a>
+  <a href="https://github.com/shanmukesh-developer/houseee-game"><img width="49%" src="./assets/card-svgamezone.svg" alt="SV Game Zone — a 33-game multiplayer hub for Android" /></a>
+</p>
 
-### 🐍 Shipping streak
+## Selected work
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/shanmukesh-developer/restaurant-management-software"><img width="32%" src="./assets/mini-besta.svg" alt="BESTA ERP — restaurant operating system" /></a>
+  <a href="https://github.com/shanmukesh-developer/corporate-smart-messanger"><img width="32%" src="./assets/mini-messenger.svg" alt="Smart Messenger — AI workspace chat with RAG search" /></a>
+  <a href="https://github.com/shanmukesh-developer/ipl-aution"><img width="32%" src="./assets/mini-ipl.svg" alt="IPL Auction — real-time multiplayer auction room" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/shanmukesh-developer/python-practice-platform"><img width="32%" src="./assets/mini-codepractice.svg" alt="Code Practice — a sandbox that stops runaway code" /></a>
+  <img width="32%" src="./assets/mini-studyos.svg" alt="StudyOS — offline-first algorithm trainer" />
+  <a href="https://github.com/shanmukesh-developer/close_chat"><img width="32%" src="./assets/mini-closechat.svg" alt="Close Chat — privacy-first real-time messaging" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/shanmukesh-developer/shanmukh-s-portfolio"><img width="32%" src="./assets/mini-portfolio.svg" alt="Portfolio — personal site and selected work" /></a>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shanmukesh-developer/shanmukesh-developer/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shanmukesh-developer/shanmukesh-developer/output/github-snake.svg" />
-  <img alt="Contribution snake eating my commit graph" width="100%" src="https://raw.githubusercontent.com/shanmukesh-developer/shanmukesh-developer/output/github-snake-dark.svg" />
-</picture>
+## Practice
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=shanmukesh-developer&theme=dark&hide_border=true&background=0d1117&ring=C9A84C&fire=C9A84C&currStreakLabel=C9A84C&sideLabels=c9d1d9&dates=8b949e" alt="Contribution streak" />
+| | |
+| :-- | :-- |
+| **Product** | Android apps, real-time multiplayer platforms, AI-assisted tools |
+| **Front end** | React, React Native, Next.js, TypeScript, Tailwind, Canvas |
+| **Back end** | Node.js, Socket.IO, Python, Flask, PostgreSQL, Supabase, Firebase |
+| **Shipping** | Capacitor, Android Studio, Docker, Google Cloud, Render |
 
-</div>
+<br/>
 
----
-
-<div align="center">
-
-### 🤝 Let's build something
-
-Got an idea that deserves to be in people's hands? **[Email me](mailto:kunjamshanmukesh@gmail.com)** or open an issue on any repo.
-
-<img width="100%" src="./assets/footer.svg" alt="If it isn't in users' hands, it isn't finished" />
-
-</div>
+<p align="center">
+  <img width="100%" src="./assets/footer.svg" alt="If it isn't in users' hands, it isn't finished." />
+</p>

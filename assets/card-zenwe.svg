@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320" role="img" aria-label="ZenWe — A local delivery super-app. Food, groceries, services and rides in one place, with dedicated apps for restaurants, vendors, riders and partners.">
+  <defs>
+    <style>
+      .serif { font-family: 'Playfair Display', Didot, 'Bodoni 72', Georgia, 'Times New Roman', serif; }
+      .sans { font-family: 'Helvetica Neue', 'Segoe UI', Arial, sans-serif; }
+      .in { animation: in 1.4s ease-out both; }
+      @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+    </style></defs>
+  <rect width="600" height="320" fill="#121316"/>
+  <rect x="0.5" y="0.5" width="599" height="319" fill="none" stroke="#2a2b30"/>
+  <rect x="0" y="0" width="600" height="3" fill="#b8975a"/>
+  <g class="in">
+    <g transform="translate(538 62)"><rect x="-20.0" y="-20.0" width="40" height="40" fill="none" stroke="#b8975a"/><text x="0" y="6.8" text-anchor="middle" class="serif" font-size="18" fill="#e9e4d8">Z</text></g>
+    <text x="40" y="62" class="sans" font-size="11" letter-spacing="4" font-weight="600" fill="#b8975a">FLAGSHIP · COMMERCE</text>
+    <text x="38" y="112" class="serif" font-size="44" fill="#f3efe6">ZenWe</text>
+    <text x="40" y="150" class="sans" font-size="15.5" fill="#a9abb2">A local delivery super-app. Food, groceries, services and</text><text x="40" y="174" class="sans" font-size="15.5" fill="#a9abb2">rides in one place, with dedicated apps for restaurants,</text><text x="40" y="198" class="sans" font-size="15.5" fill="#a9abb2">vendors, riders and partners.</text>
+    <line x1="40" y1="214" x2="560" y2="214" stroke="#26272b"/>
+    <text x="40" y="250" class="serif" font-size="30" fill="#f3efe6">5</text><text x="40" y="270" class="sans" font-size="10.5" letter-spacing="2" fill="#7d7f86">CONNECTED APPS</text><text x="215" y="250" class="serif" font-size="30" fill="#f3efe6">Live</text><text x="215" y="270" class="sans" font-size="10.5" letter-spacing="2" fill="#7d7f86">ORDER TRACKING</text><text x="390" y="250" class="serif" font-size="30" fill="#f3efe6">1</text><text x="390" y="270" class="sans" font-size="10.5" letter-spacing="2" fill="#7d7f86">ADMIN CENTRE</text>
+    <text x="40" y="298" class="sans" font-size="12" letter-spacing="1" fill="#6c6e75">React Native · Next.js · Node.js · Socket.IO · PostgreSQL</text>
+  </g>
+</svg>

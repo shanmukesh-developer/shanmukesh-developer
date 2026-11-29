@@ -1,93 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Shanmukesh Kunjam — Founder and product builder">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Shanmukesh Kunjam — Founder and Product Engineer">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#070b14"/>
-      <stop offset="0.55" stop-color="#0d1526"/>
-      <stop offset="1" stop-color="#160f24"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e0f11"/>
+      <stop offset="1" stop-color="#121316"/>
     </linearGradient>
-    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#a8802f"/>
-      <stop offset="0.35" stop-color="#f5d98a"/>
-      <stop offset="0.5" stop-color="#fff4cf"/>
-      <stop offset="0.65" stop-color="#f5d98a"/>
-      <stop offset="1" stop-color="#a8802f"/>
-      <animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="6s" repeatCount="indefinite"/>
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b8975a" stop-opacity="0"/>
+      <stop offset="0.2" stop-color="#b8975a"/>
+      <stop offset="0.8" stop-color="#b8975a"/>
+      <stop offset="1" stop-color="#b8975a" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glowA" cx="0.18" cy="0.2" r="0.55">
-      <stop offset="0" stop-color="#c9a84c" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#c9a84c" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowB" cx="0.88" cy="0.85" r="0.5">
-      <stop offset="0" stop-color="#6d5dfc" stop-opacity="0.22"/>
-      <stop offset="1" stop-color="#6d5dfc" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
-    </pattern>
+    <!-- fire: flowing ember gradient, heat shimmer, flickering glow -->
+    <linearGradient id="fire" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff6d6"/>
+      <stop offset="0.3" stop-color="#ffd27a"/>
+      <stop offset="0.6" stop-color="#ff8a2a"/>
+      <stop offset="0.85" stop-color="#e2461b"/>
+      <stop offset="1" stop-color="#8f2a10"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="0 0.06;0 -0.06;0 0.04;0 -0.03;0 0.06" dur="2.4s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="heat" x="-5%" y="-40%" width="110%" height="180%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.07" numOctaves="2" seed="3" result="n">
+        <animate attributeName="baseFrequency" values="0.012 0.07;0.016 0.1;0.012 0.07" dur="3.2s" repeatCount="indefinite"/>
+      </feTurbulence>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="glow" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
     <style>
-      .float { animation: float 7s ease-in-out infinite; }
-      .float2 { animation: float 9s ease-in-out infinite reverse; }
-      .orbit { transform-origin: 1010px 160px; animation: spin 26s linear infinite; }
-      .orbit2 { transform-origin: 1010px 160px; animation: spin 40s linear infinite reverse; }
-      .fade { animation: fade 1.4s ease-out both; }
-      .fade2 { animation: fade 1.4s .35s ease-out both; }
-      .fade3 { animation: fade 1.4s .7s ease-out both; }
-      .twinkle { animation: tw 3.2s ease-in-out infinite; }
-      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
-      @keyframes spin { to { transform: rotate(360deg); } }
-      @keyframes fade { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
-      @keyframes tw { 0%,100% { opacity: .25; } 50% { opacity: 1; } }
+      .serif { font-family: 'Playfair Display', Didot, 'Bodoni 72', Georgia, 'Times New Roman', serif; }
+      .sans { font-family: 'Helvetica Neue', 'Segoe UI', Arial, sans-serif; }
+      .in1 { animation: in 1.6s ease-out both; }
+      .in2 { animation: in 1.6s .4s ease-out both; }
+      .in3 { animation: in 1.6s .8s ease-out both; }
+      .draw { stroke-dasharray: 560; stroke-dashoffset: 560; animation: draw 1.8s .5s ease-out forwards; }
+      @keyframes in { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
     </style>
   </defs>
 
-  <rect width="1200" height="320" rx="22" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#grid)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#glowA)"/>
-  <rect width="1200" height="320" rx="22" fill="url(#glowB)"/>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <rect x="24" y="24" width="1152" height="312" fill="none" stroke="#2a2b30"/>
+  <rect x="32" y="32" width="1136" height="296" fill="none" stroke="#1c1d21"/>
 
-  <!-- stars -->
-  <g fill="#f5d98a">
-    <circle class="twinkle" cx="120" cy="52" r="1.6"/>
-    <circle class="twinkle" cx="420" cy="34" r="1.2" style="animation-delay:.8s"/>
-    <circle class="twinkle" cx="760" cy="58" r="1.4" style="animation-delay:1.6s"/>
-    <circle class="twinkle" cx="640" cy="286" r="1.2" style="animation-delay:.4s"/>
-    <circle class="twinkle" cx="300" cy="280" r="1.5" style="animation-delay:2s"/>
-    <circle class="twinkle" cx="860" cy="250" r="1.1" style="animation-delay:1.1s"/>
+  <!-- monogram -->
+  <g class="in1" transform="translate(600 92)">
+    <rect x="-26" y="-26" width="52" height="52" fill="none" stroke="#b8975a" transform="rotate(45)"/>
+    <text x="0" y="9" text-anchor="middle" class="serif" font-size="26" fill="#e9e4d8" letter-spacing="1">SK</text>
   </g>
 
-  <!-- left accent bar -->
-  <rect x="72" y="92" width="5" height="136" rx="2.5" fill="url(#gold)"/>
-
-  <!-- text -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-    <text class="fade" x="100" y="118" font-size="16" font-weight="700" letter-spacing="6" fill="#8b9bb4">FOUNDER · PRODUCT BUILDER</text>
-    <text class="fade2" x="96" y="182" font-size="62" font-weight="800" fill="url(#gold)" letter-spacing="-1">Shanmukesh Kunjam</text>
-    <text class="fade3" x="100" y="222" font-size="20" font-weight="500" fill="#d7deea">Android apps · real-time platforms · AI tools — idea to Play Store, end to end.</text>
-    <g class="fade3" font-size="14" font-weight="700">
-      <rect x="100" y="244" width="132" height="30" rx="15" fill="#c9a84c" fill-opacity="0.14" stroke="#c9a84c" stroke-opacity="0.55"/>
-      <text x="166" y="264" text-anchor="middle" fill="#f5d98a">🛵 ZenWe</text>
-      <rect x="244" y="244" width="168" height="30" rx="15" fill="#6d5dfc" fill-opacity="0.16" stroke="#8b7dff" stroke-opacity="0.6"/>
-      <text x="328" y="264" text-anchor="middle" fill="#cfc8ff">🎮 SV Game Zone</text>
-    </g>
+  <!-- the name, on fire -->
+  <g class="in1">
+    <text x="600" y="198" text-anchor="middle" class="serif" font-size="66" letter-spacing="2" fill="#ff7a1a" filter="url(#glow)" opacity="0.55">Shanmukesh Kunjam<animate attributeName="opacity" values="0.45;0.7;0.5;0.8;0.45" dur="1.7s" repeatCount="indefinite"/></text>
+    <text x="600" y="198" text-anchor="middle" class="serif" font-size="66" letter-spacing="2" fill="url(#fire)" filter="url(#heat)">Shanmukesh Kunjam</text>
   </g>
-
-  <!-- emblem: orbiting product planets -->
-  <g class="float">
-    <circle cx="1010" cy="160" r="92" fill="none" stroke="#c9a84c" stroke-opacity="0.25" stroke-dasharray="3 7"/>
-    <circle cx="1010" cy="160" r="128" fill="none" stroke="#8b7dff" stroke-opacity="0.18"/>
-    <g class="orbit">
-      <circle cx="1102" cy="160" r="12" fill="#f5d98a"/>
-      <circle cx="1098" cy="156" r="4" fill="#fff" fill-opacity="0.6"/>
-    </g>
-    <g class="orbit2">
-      <circle cx="882" cy="160" r="9" fill="#8b7dff"/>
-      <circle cx="1010" cy="32" r="7" fill="#3ddc84"/>
-    </g>
-    <circle cx="1010" cy="160" r="56" fill="#0d1526" stroke="url(#gold)" stroke-width="3"/>
-    <text x="1010" y="176" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="800" fill="url(#gold)">SK</text>
+  <g>
+    <circle cx="494" cy="197" r="1.5" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="197;69" dur="2.4s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="cx" values="494;481" dur="2.4s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.4s" begin="1.9s" repeatCount="indefinite"/></circle>
+    <circle cx="322" cy="199" r="2.2" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="199;123" dur="2.4s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="cx" values="322;311" dur="2.4s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.4s" begin="1.5s" repeatCount="indefinite"/></circle>
+    <circle cx="678" cy="201" r="1.3" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="201;125" dur="3.6s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="cx" values="678;680" dur="3.6s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="3.6s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="474" cy="197" r="1.2" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="197;117" dur="2.9s" begin="2.9s" repeatCount="indefinite"/><animate attributeName="cx" values="474;476" dur="2.9s" begin="2.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.9s" begin="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="523" cy="200" r="2.0" fill="#ffb347" opacity="0"><animate attributeName="cy" values="200;125" dur="2.3s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="cx" values="523;521" dur="2.3s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.3s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="579" cy="203" r="2.1" fill="#ffb347" opacity="0"><animate attributeName="cy" values="203;101" dur="2.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="cx" values="579;567" dur="2.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.8s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="615" cy="203" r="1.1" fill="#ffb347" opacity="0"><animate attributeName="cy" values="203;67" dur="2.9s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="cx" values="615;613" dur="2.9s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.9s" begin="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="391" cy="200" r="1.8" fill="#ffb347" opacity="0"><animate attributeName="cy" values="200;126" dur="3.8s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="cx" values="391;402" dur="3.8s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="3.8s" begin="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="504" cy="199" r="1.0" fill="#ffd27a" opacity="0"><animate attributeName="cy" values="199;84" dur="4.1s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="cx" values="504;497" dur="4.1s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="4.1s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="336" cy="202" r="1.4" fill="#ffb347" opacity="0"><animate attributeName="cy" values="202;73" dur="4.6s" begin="2.9s" repeatCount="indefinite"/><animate attributeName="cx" values="336;333" dur="4.6s" begin="2.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="4.6s" begin="2.9s" repeatCount="indefinite"/></circle>
+    <circle cx="314" cy="200" r="2.1" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="200;115" dur="2.5s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="cx" values="314;302" dur="2.5s" begin="0.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.5s" begin="0.2s" repeatCount="indefinite"/></circle>
+    <circle cx="539" cy="203" r="1.3" fill="#fff1c1" opacity="0"><animate attributeName="cy" values="203;89" dur="2.6s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="cx" values="539;528" dur="2.6s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.6s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="818" cy="198" r="2.4" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="198;91" dur="3.1s" begin="3.1s" repeatCount="indefinite"/><animate attributeName="cx" values="818;808" dur="3.1s" begin="3.1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="3.1s" begin="3.1s" repeatCount="indefinite"/></circle>
+    <circle cx="391" cy="201" r="1.4" fill="#ffb347" opacity="0"><animate attributeName="cy" values="201;130" dur="4.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="cx" values="391;380" dur="4.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="4.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="666" cy="199" r="1.9" fill="#fff1c1" opacity="0"><animate attributeName="cy" values="199;117" dur="4.3s" begin="3.3s" repeatCount="indefinite"/><animate attributeName="cx" values="666;673" dur="4.3s" begin="3.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="4.3s" begin="3.3s" repeatCount="indefinite"/></circle>
+    <circle cx="840" cy="202" r="1.5" fill="#fff1c1" opacity="0"><animate attributeName="cy" values="202;54" dur="4.1s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="cx" values="840;828" dur="4.1s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="4.1s" begin="1.4s" repeatCount="indefinite"/></circle>
+    <circle cx="337" cy="197" r="1.0" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="197;108" dur="2.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="cx" values="337;322" dur="2.6s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></circle>
+    <circle cx="622" cy="204" r="1.5" fill="#ffb347" opacity="0"><animate attributeName="cy" values="204;78" dur="2.4s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="cx" values="622;626" dur="2.4s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.4s" begin="0.7s" repeatCount="indefinite"/></circle>
+    <circle cx="661" cy="200" r="1.7" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="200;119" dur="3.4s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="cx" values="661;656" dur="3.4s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="3.4s" begin="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="361" cy="199" r="0.9" fill="#ffb347" opacity="0"><animate attributeName="cy" values="199;105" dur="4.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="cx" values="361;375" dur="4.2s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="4.2s" begin="0.6s" repeatCount="indefinite"/></circle>
+    <circle cx="388" cy="200" r="2.3" fill="#ffb347" opacity="0"><animate attributeName="cy" values="200;128" dur="3.5s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="cx" values="388;394" dur="3.5s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="3.5s" begin="3.4s" repeatCount="indefinite"/></circle>
+    <circle cx="611" cy="203" r="1.7" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="203;101" dur="2.7s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="cx" values="611;615" dur="2.7s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.7s" begin="1.9s" repeatCount="indefinite"/></circle>
   </g>
-  <g class="float2" fill="none" stroke="#c9a84c" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round">
-    <path d="M1140 60 l10 10 m0 -10 l-10 10"/>
-    <path d="M870 270 h14 m-7 -7 v14"/>
-  </g>
+  <path class="draw" d="M320 226 H880" stroke="url(#rule)" stroke-width="1.2"/>
+  <text class="sans in2" x="600" y="262" text-anchor="middle" font-size="15" fill="#b8975a" letter-spacing="7" font-weight="600">FOUNDER · PRODUCT ENGINEER</text>
+  <text class="sans in3" x="600" y="296" text-anchor="middle" font-size="15" fill="#8a8c93" letter-spacing="1.5">Creator of ZenWe and SV Game Zone</text>
 </svg>
