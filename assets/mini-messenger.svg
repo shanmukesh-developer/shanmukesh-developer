@@ -9,7 +9,7 @@
   <rect width="390" height="150" fill="#121316"/>
   <rect x="0.5" y="0.5" width="389" height="149" fill="none" stroke="#2a2b30"/>
   <g class="in">
-    <g transform="translate(52 58)"><rect x="-18.0" y="-18.0" width="36" height="36" fill="none" stroke="#b8975a"/><text x="0" y="6.1" text-anchor="middle" class="serif" font-size="17" fill="#e9e4d8">M</text></g>
+    <g transform="translate(52 58)"><rect x="-21.0" y="-21.0" width="42" height="42" fill="none" stroke="#b8975a"/><g transform="scale(1.050) translate(-12 -12)" fill="none" stroke="#e9e4d8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path d="M5 5.5h14a1 1 0 0 1 1 1v8.5a1 1 0 0 1-1 1h-8l-4 3v-3H5a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1z"/><path d="M12 8l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7z"/></g></g>
     <text x="92" y="54" class="serif" font-size="24" fill="#f3efe6">Smart Messenger</text>
     <text x="92" y="78" class="sans" font-size="13" fill="#a9abb2">AI workspace chat with RAG search</text>
     <line x1="24" y1="104" x2="366" y2="104" stroke="#26272b"/>

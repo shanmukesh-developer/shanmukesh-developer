@@ -3,11 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="mailto:kunjamshanmukesh@gmail.com">Email</a>
-  &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/shannu._85">Instagram</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/shanmukesh-developer?tab=repositories">All work</a>
+  <a href="mailto:kunjamshanmukesh@gmail.com"><img height="44" src="./assets/link-email.svg" alt="Email" /></a>
+  <a href="https://www.instagram.com/shannu._85"><img height="44" src="./assets/link-instagram.svg" alt="Instagram" /></a>
+  <a href="https://github.com/shanmukesh-developer?tab=repositories"><img height="44" src="./assets/link-work.svg" alt="All work" /></a>
 </p>
 
 <br/>
