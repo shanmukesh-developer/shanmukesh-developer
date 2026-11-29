@@ -14,7 +14,9 @@
 
 I build products end to end — from the first sketch to an app in people's hands. Design, interfaces, real-time servers, databases and store releases, usually as a team of one. I care most about the details users feel: speed, clarity and the moment something just works.
 
-<br/>
+<p align="center">
+  <img width="100%" src="./assets/stats.svg" alt="2,158 contributions in 12 months · 9 products built · 33 games shipped · 5 apps in one platform" />
+</p>
 
 ## Flagship
 
@@ -41,7 +43,7 @@ I build products end to end — from the first sketch to an app in people's hand
 
 ## Practice
 
-| | |
+| Area | Tools |
 | :-- | :-- |
 | **Product** | Android apps, real-time multiplayer platforms, AI-assisted tools |
 | **Front end** | React, React Native, Next.js, TypeScript, Tailwind, Canvas |
