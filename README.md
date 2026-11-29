@@ -28,17 +28,20 @@ I build products end to end — from the first sketch to an app in people's hand
 ## Selected work
 
 <p align="center">
-  <a href="https://github.com/shanmukesh-developer/restaurant-management-software"><img width="32%" src="./assets/mini-besta.svg" alt="BESTA ERP — restaurant operating system" /></a>
-  <a href="https://github.com/shanmukesh-developer/corporate-smart-messanger"><img width="32%" src="./assets/mini-messenger.svg" alt="Smart Messenger — AI workspace chat with RAG search" /></a>
-  <a href="https://github.com/shanmukesh-developer/ipl-aution"><img width="32%" src="./assets/mini-ipl.svg" alt="IPL Auction — real-time multiplayer auction room" /></a>
+  <a href="https://github.com/shanmukesh-developer/restaurant-management-software"><img width="49%" src="./assets/mini-besta.svg" alt="BESTA ERP — restaurant operating system" /></a>
+  <a href="https://github.com/shanmukesh-developer/corporate-smart-messanger"><img width="49%" src="./assets/mini-messenger.svg" alt="Smart Messenger — AI workspace chat with RAG search" /></a>
+  <a href="https://github.com/shanmukesh-developer/ipl-aution"><img width="49%" src="./assets/mini-ipl.svg" alt="IPL Auction — real-time multiplayer auction room" /></a>
+  <a href="https://github.com/shanmukesh-developer/python-practice-platform"><img width="49%" src="./assets/mini-codepractice.svg" alt="Code Practice — a sandbox that stops runaway code" /></a>
+  <img width="49%" src="./assets/mini-studyos.svg" alt="StudyOS — offline-first algorithm trainer" />
+  <a href="https://github.com/shanmukesh-developer/close_chat"><img width="49%" src="./assets/mini-closechat.svg" alt="Close Chat — privacy-first real-time messaging" /></a>
+  <a href="https://github.com/shanmukesh-developer/shanmukh-s-portfolio"><img width="49%" src="./assets/mini-portfolio.svg" alt="Portfolio — personal site and selected work" /></a>
+  <a href="https://github.com/shanmukesh-developer?tab=repositories"><img width="49%" src="./assets/mini-archive.svg" alt="The archive — every repository" /></a>
 </p>
+
+## Timeline
+
 <p align="center">
-  <a href="https://github.com/shanmukesh-developer/python-practice-platform"><img width="32%" src="./assets/mini-codepractice.svg" alt="Code Practice — a sandbox that stops runaway code" /></a>
-  <img width="32%" src="./assets/mini-studyos.svg" alt="StudyOS — offline-first algorithm trainer" />
-  <a href="https://github.com/shanmukesh-developer/close_chat"><img width="32%" src="./assets/mini-closechat.svg" alt="Close Chat — privacy-first real-time messaging" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/shanmukesh-developer/shanmukh-s-portfolio"><img width="32%" src="./assets/mini-portfolio.svg" alt="Portfolio — personal site and selected work" /></a>
+  <img width="100%" src="./assets/timeline.svg" alt="2026 — Feb: IPL Auction. Mar: SV Game Zone, BESTA ERP, ZenWe, Close Chat. Apr: Smart Messenger. Jun: Code Practice, Portfolio. Now: ZenWe and SV Game Zone, in active development." />
 </p>
 
 ## Practice
