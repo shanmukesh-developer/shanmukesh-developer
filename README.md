@@ -23,6 +23,10 @@ I build products end to end — from the first sketch to an app in people's hand
   <a href="https://github.com/shanmukesh-developer/houseee-game"><img width="49%" src="./assets/card-svgamezone.svg" alt="SV Game Zone — a 33-game multiplayer hub for Android" /></a>
 </p>
 
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.srm.hostelbites"><img height="44" src="./assets/link-zenwe-play.svg" alt="ZenWe on Google Play" /></a>
+</p>
+
 ## Selected work
 
 <p align="center">
