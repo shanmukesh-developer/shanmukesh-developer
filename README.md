@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/banner.svg" alt="Shanmukesh Kunjam — Founder and Product Engineer" />
+  <img width="100%" src="./assets/banner.svg" alt="Shanmukesh Kunjam — Founder of ZenWe, Product Engineer" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <br/>
 
-I build products end to end — from the first sketch to an app in people's hands. Design, interfaces, real-time servers, databases and store releases, usually as a team of one. I care most about the details users feel: speed, clarity and the moment something just works.
+I'm the founder of **[ZenWe](https://play.google.com/store/apps/details?id=com.srm.hostelbites)**, a local delivery app for campuses, live on Google Play. I build products end to end — from the first sketch to an app in people's hands. Design, interfaces, real-time servers, databases and store releases, usually as a team of one. I care most about the details users feel: speed, clarity and the moment something just works.
 
 <p align="center">
   <img width="100%" src="./assets/stats.svg" alt="2,158 contributions in 12 months · 9 products built · 33 games shipped · 5 apps in one platform" />
@@ -19,13 +19,15 @@ I build products end to end — from the first sketch to an app in people's hand
 ## Flagship
 
 <p align="center">
-  <a href="https://github.com/shanmukesh-developer/zenvy"><img width="49%" src="./assets/card-zenwe.svg" alt="ZenWe — a local delivery super-app for food, groceries, services and rides" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.srm.hostelbites"><img width="49%" src="./assets/card-zenwe.svg" alt="ZenWe — a local delivery super-app for food, groceries, services and rides" /></a>
   <a href="https://github.com/shanmukesh-developer/houseee-game"><img width="49%" src="./assets/card-svgamezone.svg" alt="SV Game Zone — a 33-game multiplayer hub for Android" /></a>
 </p>
 
 <p align="center">
   <a href="https://play.google.com/store/apps/details?id=com.srm.hostelbites"><img height="44" src="./assets/link-zenwe-play.svg" alt="ZenWe on Google Play" /></a>
 </p>
+
+<p align="center"><sub>ZenWe's source code is private. The app is on Google Play.</sub></p>
 
 ## Selected work
 

@@ -80,6 +80,6 @@
     <circle cx="611" cy="203" r="1.7" fill="#ff9a3c" opacity="0"><animate attributeName="cy" values="203;101" dur="2.7s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="cx" values="611;615" dur="2.7s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0.8;0" keyTimes="0;0.15;0.6;1" dur="2.7s" begin="1.9s" repeatCount="indefinite"/></circle>
   </g>
   <path class="draw" d="M320 226 H880" stroke="url(#rule)" stroke-width="1.2"/>
-  <text class="sans in2" x="600" y="262" text-anchor="middle" font-size="15" fill="#b8975a" letter-spacing="7" font-weight="600">FOUNDER · PRODUCT ENGINEER</text>
-  <text class="sans in3" x="600" y="296" text-anchor="middle" font-size="15" fill="#8a8c93" letter-spacing="1.5">Creator of ZenWe and SV Game Zone</text>
+  <text class="sans in2" x="600" y="262" text-anchor="middle" font-size="15" fill="#b8975a" letter-spacing="7" font-weight="600">FOUNDER OF ZENWE · PRODUCT ENGINEER</text>
+  <text class="sans in3" x="600" y="296" text-anchor="middle" font-size="15" fill="#8a8c93" letter-spacing="1.5">ZenWe is live on Google Play · also the creator of SV Game Zone</text>
 </svg>
