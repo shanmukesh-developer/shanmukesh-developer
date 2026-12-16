@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/banner.svg" alt="Shanmukesh Kunjam — Founder of ZenWe, Product Engineer" />
+  <img width="100%" src="./assets/banner.svg" alt="Shanmukesh Kunjam — Founder and developer of ZenWe" />
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 <br/>
 
-I'm the founder of **[ZenWe](https://play.google.com/store/apps/details?id=com.srm.hostelbites)**, a local delivery app for campuses, live on Google Play. I build products end to end — from the first sketch to an app in people's hands. Design, interfaces, real-time servers, databases and store releases, usually as a team of one. I care most about the details users feel: speed, clarity and the moment something just works.
+I'm Kunjam Shanmukesh, the founder and developer of **[ZenWe](https://shanmukesh-developer.github.io/)**, a local delivery app for campuses, live on Google Play. I build products end to end — from the first sketch to an app in people's hands. Design, interfaces, real-time servers, databases and store releases, usually as a team of one. I care most about the details users feel: speed, clarity and the moment something just works.
 
 <p align="center">
   <img width="100%" src="./assets/stats.svg" alt="2,158 contributions in 12 months · 9 products built · 33 games shipped · 5 apps in one platform" />
@@ -24,11 +24,12 @@ I'm the founder of **[ZenWe](https://play.google.com/store/apps/details?id=com.s
 </p>
 
 <p align="center">
+  <a href="https://shanmukesh-developer.github.io/"><img height="44" src="./assets/link-zenwe-website.svg" alt="ZenWe website" /></a>
   <a href="https://play.google.com/store/apps/details?id=com.srm.hostelbites"><img height="44" src="./assets/link-zenwe-play.svg" alt="ZenWe on Google Play" /></a>
   <a href="https://shanmukesh-developer.github.io/sv-watcher/"><img height="44" src="./assets/link-svwatcher-download.svg" alt="Download SV Watcher for Windows" /></a>
 </p>
 
-<p align="center"><sub>ZenWe's source code is private. The app is on Google Play.</sub></p>
+<p align="center"><sub>ZenWe's source code is private. The app is on Google Play. More about ZenWe and its founder: <a href="https://shanmukesh-developer.github.io/kunjam-shanmukesh/">Kunjam Shanmukesh</a>.</sub></p>
 
 ## Selected work
 
