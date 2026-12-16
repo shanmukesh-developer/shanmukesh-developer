@@ -36,11 +36,11 @@ I'm Kunjam Shanmukesh, the founder and developer of **[ZenWe](https://shanmukesh
 <p align="center">
   <a href="https://shanmukesh-developer.github.io/sv-watcher/"><img width="49%" src="./assets/mini-svwatcher.svg" alt="SV Watcher — synced watch parties with voice and chat, free for Windows" /></a>
   <a href="https://github.com/shanmukesh-developer/restaurant-management-software"><img width="49%" src="./assets/mini-besta.svg" alt="BESTA ERP — restaurant operating system" /></a>
-  <a href="https://github.com/shanmukesh-developer/corporate-smart-messanger"><img width="49%" src="./assets/mini-messenger.svg" alt="Smart Messenger — AI workspace chat with RAG search" /></a>
+  <img width="49%" src="./assets/mini-messenger.svg" alt="Smart Messenger — AI workspace chat with RAG search" />
   <a href="https://github.com/shanmukesh-developer/ipl-aution"><img width="49%" src="./assets/mini-ipl.svg" alt="IPL Auction — real-time multiplayer auction room" /></a>
   <a href="https://github.com/shanmukesh-developer/python-practice-platform"><img width="49%" src="./assets/mini-codepractice.svg" alt="Code Practice — a sandbox that stops runaway code" /></a>
   <img width="49%" src="./assets/mini-studyos.svg" alt="StudyOS — offline-first algorithm trainer" />
-  <a href="https://github.com/shanmukesh-developer/close_chat"><img width="49%" src="./assets/mini-closechat.svg" alt="Close Chat — privacy-first real-time messaging" /></a>
+  <img width="49%" src="./assets/mini-closechat.svg" alt="Close Chat — privacy-first real-time messaging" />
   <a href="https://github.com/shanmukesh-developer/shanmukh-s-portfolio"><img width="49%" src="./assets/mini-portfolio.svg" alt="Portfolio — personal site and selected work" /></a>
 </p>
 
